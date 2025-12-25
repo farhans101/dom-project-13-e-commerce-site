@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+}
+
+.container {
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+    background-color: white;
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: space-between;
+}
+
+.product {
+    text-align: center;
+    background-color: #e2e2e2;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 0 10px;
+    width: 30%;
+}
+
+.product h2 {
+    margin-top: 0;
+}
+
+
+.removeBtn {
+    background-color: #dc3545;
+    margin-right: 50px;
+}
+
+.removeBtn:hover {
+    background-color: #bb2d3b;
+}
+
+button {
+    background-color: green;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+.cart {
+    background-color: #f9f9f9;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+.cart ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cart ul li {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+button:hover {
+    background-color: rgb(1, 94, 1);
+}
+
+#buyBtn {
+    background-color: #007bff;
+}
+
+#buyBtn:hover {
+    background-color: #0354aa;
+}
